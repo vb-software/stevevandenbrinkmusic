@@ -115,7 +115,7 @@ window.SITE = {
    ]),
 
    ...act("Erin Monroe", [
-    { date: "2026-12-19", time: "6 – 11 PM",       venue: "Butcher Block Social",    address: "9900 Cherry Valley Ave SE", city: "Caledonia, MI", note: "Jingle Jam · Mel Trotter Benefit" },
+    { date: "2026-12-19", time: "6 – 11 PM",       venue: "Butcher Block Social",    address: "9900 Cherry Valley Ave SE", city: "Caledonia, MI", note: "Jingle Jam" },
     { date: "2026-12-06", time: "3 PM",            venue: "Wealthy Theatre",         address: "1130 Wealthy St SE",    city: "Grand Rapids, MI", note: "A Winter's Tune" },
     { date: "2026-09-11", time: "12 – 3 PM",       venue: "The Lucky Wolf",          address: "404 E. Michigan Ave.",  city: "Paw Paw, MI" },
     { date: "2026-03-21", time: "8 PM",            venue: "Tip Top Deluxe",          address: "760 Butterworth St. SW", city: "Grand Rapids, MI", note: "Linda Ronstadt Tribute" },
