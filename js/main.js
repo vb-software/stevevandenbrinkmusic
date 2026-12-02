@@ -142,6 +142,11 @@
     const date = `<div class="gig-date"><span class="m">${mon(g._d)}</span><span class="d">${g._d.getDate()}</span><span class="y">${dow(g._d)}</span></div>`;
     if (g.private) return `<li class="gig">${date}<div class="gig-info"><strong>Private event</strong></div></li>`;
     const meta = [g.city && esc(g.city), g.time && `<span class="nowrap">${esc(g.time)}</span>`].filter(Boolean).join(" · ");
+    // ticketed: true -> ticket icon + "Ticketed"; tickets: "<url>" -> icon + "Tickets" link
+    const TICKET = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5V6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v2a2.5 2.5 0 0 0 0 5v2a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 15.5v-2a2.5 2.5 0 0 0 0-5z"/><path d="M14.5 5v2.2M14.5 10.9v2.2M14.5 16.8V19"/></svg>';
+    const ticket = g.tickets
+      ? `<a class="gig-ticket" href="${esc(g.tickets)}" target="_blank" rel="noopener">${TICKET}Tickets</a>`
+      : g.ticketed ? `<span class="gig-ticket">${TICKET}Ticketed</span>` : "";
     const links = [];
     if (g.address) {
       const q = encodeURIComponent(`${g.venue}, ${g.address}, ${g.city || ""}`);
@@ -151,7 +156,7 @@
     return `<li class="gig">${date}
       <div class="gig-info"><strong>${esc(g.venue)}</strong>${tag(g)}
         <span class="gig-act">${withAct(g)}</span>
-        <span>${meta}</span>${links.length ? `<p class="gig-links">${links.join(" · ")}</p>` : ""}</div>
+        <span>${meta}</span>${ticket}${links.length ? `<p class="gig-links">${links.join(" · ")}</p>` : ""}</div>
     </li>`;
   }
 

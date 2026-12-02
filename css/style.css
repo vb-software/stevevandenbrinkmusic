@@ -287,3 +287,8 @@ section[id] { scroll-margin-top: 64px; }
 .contact-label { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .contact-value { font-size: 1.08rem; font-weight: 500; color: var(--text); overflow-wrap: break-word; }
 @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* ticketed gigs */
+.gig-info .gig-ticket { display: inline-flex; align-items: center; gap: .4rem; margin-top: .4rem; font-size: .85rem; font-weight: 600; color: var(--accent); }
+.gig-ticket svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+a.gig-ticket:hover { color: #d8bb84; }
