@@ -63,6 +63,9 @@ window.SITE = {
   */
   gigs: [
    ...act("Hazy Past", [
+    // ---- 2027 ----
+    { date: "2027-01-15", time: "7 – 11 PM",       venue: "Tip Top Deluxe",          address: "760 Butterworth St. SW", city: "Grand Rapids, MI", note: "Benefit for Daina Puodziunas" },
+
     // ---- 2026 ----
     { date: "2026-11-13", time: "8 PM – 12 AM",    venue: "Billy's Lounge",          address: "1437 Wealthy St. SE",   city: "Grand Rapids, MI", note: "Rolling Stones Tribute" },
     { date: "2026-09-26", time: "8 – 11 PM",       venue: "Rockford Brewing Co.",    address: "12 E. Bridge St.",      city: "Rockford, MI",     note: "Rolling Stones Tribute" },
