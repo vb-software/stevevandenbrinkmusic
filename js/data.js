@@ -64,7 +64,7 @@ window.SITE = {
   gigs: [
    ...act("Hazy Past", [
     // ---- 2027 ----
-    { date: "2027-01-15", time: "7 – 11 PM",       venue: "Tip Top Deluxe",          address: "760 Butterworth St. SW", city: "Grand Rapids, MI", note: "Benefit for Daina Puodziunas" },
+    { date: "2027-01-15", time: "7 – 11 PM",       venue: "Tip Top Deluxe",          address: "760 Butterworth St. SW", city: "Grand Rapids, MI", note: "Benefit for Daina Puodziunas", tickets: "https://www.ticketweb.com/event/a-benefit-for-dancing-daina-tip-top-deluxe-bar-tickets/15105443" },
 
     // ---- 2026 ----
     { date: "2026-11-13", time: "8 PM – 12 AM",    venue: "Billy's Lounge",          address: "1437 Wealthy St. SE",   city: "Grand Rapids, MI", note: "Rolling Stones Tribute" },
