@@ -64,7 +64,7 @@ window.SITE = {
   gigs: [
    ...act("Hazy Past", [
     // ---- 2027 ----
-    { date: "2027-07-09", time: "7:30 – 9:30 PM",  venue: "Hastings Live!",          address: "Thornapple Plaza",      city: "Hastings, MI",     note: "Talking Heads · Stop Making Sense" },
+    { date: "2027-07-09", time: "7:30 – 9 PM",     venue: "Hastings Live!",          address: "Thornapple Plaza",      city: "Hastings, MI",     note: "Talking Heads · Stop Making Sense" },
     { date: "2027-01-15", time: "7 – 11 PM",       venue: "Tip Top Deluxe",          address: "760 Butterworth St. SW", city: "Grand Rapids, MI", note: "Benefit for Daina Puodziunas", tickets: "https://www.ticketweb.com/event/a-benefit-for-dancing-daina-tip-top-deluxe-bar-tickets/15105443" },
 
     // ---- 2026 ----
